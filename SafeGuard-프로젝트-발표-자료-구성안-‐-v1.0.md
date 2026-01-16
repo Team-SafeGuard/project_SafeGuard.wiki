@@ -1,96 +1,125 @@
-# 📑 SafeGuard 프로젝트 발표 자료 구성안 (PPT Outline)
+# 📑 SafeGuard 상세 발표 시나리오 및 PPT 구성안
 
-> **주제**: "복잡한 민원 접수는 그만, AI로 누구나 쉽게" 
-> **컨셉**: 사용자 친화적(User-Friendly) + 기술적 우수성(AI Powered)
-
----
-
-## 1. 표지 (Title Slide)
-- **메인 타이틀**: SafeGuard (세이프가드)
-- **서브 타이틀**: AI 기반 민원 자동 분류 및 원스톱 처리 플랫폼
-- **캐치프레이즈**: "말로 하면 알아서 척척, 누구나 쉬운 민원 접수"
-- **발표자/팀명**: SafeGuard Team
+> **발표 컨셉**: Storytelling
+> **총 분량**: 15~20 페이지 예상
+> **핵심 메시지**: "복잡한 행정 분류는 AI에게 맡기고, 시민은 신고만 하세요."
 
 ---
 
-## 2. 추진 배경 (Background & Problem)
-### "민원 신청, 왜 이렇게 어렵죠?"
+## [Section 1] Intro: 문제 제기 (Why Now?)
 
-**1. 접수 창구의 혼란 (Complexity)**
-- **현황**: 안전신문고 vs 국민신문고... "내 민원은 어디로 가야 하나요?"
-- **문제점**: 기관별 역할이 모호하여 시민들이 접수 단계부터 혼란을 겪음.
+### Slide 1: 표지
+- **Main Text**: SafeGuard (세이프가드)
+- **Sub Text**: AI 기반 지능형 민원 통합 처리 시스템
+- **Image**: 다양한 연령대의 시민들이 스마트폰을 들고 있는 일러스트 + 연결된 행정 기관들의 모습.
+- **Presenter Note**: "안녕하세요, 누구나 쉽게, 말 한마디로 끝나는 민원 서비스 SafeGuard 팀입니다."
 
-**2. 처리 기관 찾기의 어려움 (Manual Selection)**
-- **현황**: 민원 신청 시 사용자가 직접 '소관 부서'를 지정해야 함.
-- **문제점**: "도로 파손은 구청? 시청? 국토부?" → 잘못된 지정으로 인한 '부서 핑퐁' 및 처리 지연.
+### Slide 2: 민원 접수의 현실 (The Pain Point)
+- **Visual**: 
+    1. 왼쪽: '안전신문고', '국민신문고', '지자체 민원실' 로고가 뒤섞여 혼란스러운 이미지.
+    2. 오른쪽: 복잡한 드롭다운 메뉴("도로과? 교통과? 건설과?") 앞에서 고민하는 사용자.
+- **Key Message**: 
+    - "도로가 깨졌는데... 안전신문고에 해야 하나요? 구청에 해야 하나요?"
+    - **Pain Point**: 기관 간 경계의 모호함 + 사용자가 직접 처리 부서를 찾아야 하는 수동 시스템의 한계.
 
-**3. 디지털 소외 계층 발생 (Accessibility)**
-- **현황**: 복잡한 텍스트 입력과 인증 절차.
-- **문제점**: 어르신 등 키보드 입력이 어려운 사용자에게는 높은 진입 장벽.
-
----
-
-## 3. 해결 방안 (Our Solution)
-### "SafeGuard는 '고민'을 없앴습니다."
-
-**1. 기관 선택 자동화 (Automation)**
-- 사용자가 기관을 몰라도 됩니다.
-- **AI가 내용을 분석하여 가장 적합한 부서로 자동 배정**합니다.
-
-**2. 입력 방식의 다양화 (Inclusivity)**
-- **Text**: 기존 방식이 편한 일반인을 위한 **빠른 텍스트 입력**.
-- **Voice**: 타자 치기 힘든 어르신을 위한 **"말하는 대로 써지는" 음성 접수**.
-- **Image**: 설명하기 힘들 땐 **"사진 한 장"으로 끝내는 이미지 접수**.
+### Slide 3: 디지털 사각지대 (The Gap)
+- **Visual**: 
+    - 작은 글씨의 모바일 화면을 보며 찡그리는 어르신 이미지.
+    - 키보드 타이핑이 불편한 상황(짐을 들고 있거나, 이동 중).
+- **Text**: 
+    - "디지털 행정은 발전했지만, 누군가에게는 여전히 높은 벽입니다."
+    - **Keyword**: 디지털 소외 계층, 접근성(Accessibility).
 
 ---
 
-## 4. 핵심 기능 시연 (Core Features & UX)
-### "누구나 쉽고 빠르게, 3-Way 접수 시스템"
+## [Section 2] Solution: 우리의 제안 (What is SafeGuard?)
 
-**Scene 1. 어르신을 위한 [음성/이미지 접수]**
-- **Situation**: 길 가다 발견한 보도블록 파손.
-- **Action**: "여기 길이 깨졌어요"라고 말하고 사진 촬영.
-- **AI Logic**: 
-  - 🗣️ **STT**: 음성을 텍스트로 변환.
-  - 📷 **YOLO**: 사진 속 '파손된 보도블록' 자동 인식.
-  - 🤖 **Result**: "도로교통과"로 자동 접수 완료.
+### Slide 4: SafeGuard 솔루션 개요
+- **Concept**: **"One Input, Auto Routing"**
+- **Visual**: 
+    - [시민] → (음성/사진/텍스트) → [SafeGuard AI Box] → (자동 분류) → [담당 공무원]
+- **Message**: "입력은 자유롭게, 처리는 정확하게."
 
-**Scene 2. 일반인을 위한 [텍스트 접수]**
-- **Situation**: 퇴근길 가로등 고장 신고.
-- **Action**: 키보드로 빠르게 상황 설명 입력.
-- **AI Logic**: 
-  - 🧠 **RAG**: 텍스트 분석 → 관련 법령 매칭 → "도로관리과" 자동 분류.
+### Slide 5: 3-Way Multi-modal Input (핵심 차별점)
+- **Structure (3단 구성)**:
+    1.  **For General (일반인)**: **Text Input**. 가장 익숙하고 빠른 방식. 
+    2.  **For Elderly (어르신)**: **Voice Input**. "전화하듯 말하면 글로 써주는" 타자 없는 접수.
+    3.  **For Intuition (직관성)**: **Image Input**. "백 마디 말보다 사진 한 장." 찍으면 뭔지 아는 AI.
 
 ---
 
-## 5. 핵심 기술 (Technical Highlights)
-### "빠르고 정확한 AI 엔진"
+## [Section 3] Tech: 핵심 기술 (How it works?)
 
-**1. 정확한 분류 (Accuracy)**
-- **RAG (검색 증강 생성)**: 단순 키워드 매칭이 아닌, '법령'과 '유사 사례'를 학습하여 정확한 소관 부서 매칭.
-- **Hybrid Search**: 의미 기반(Vector) + 키워드 기반(BM25) 검색으로 빈틈없는 분류.
+### Slide 6: System Archtecture (High Level)
+- **Diagram**: 
+    - Client(React) ↔ API Gateway(Nginx) ↔ Backend(Spring Boot) ↔ AI Mesh(FastAPI)
+- **Tech Stack**: Spring Boot 3.4, React 19, Docker Compose, Milvus, YOLOv8, Whisper.
+- **Core Value**: **On-Premise Ready**. 외부망 단절 상황(보안)에서도 동작 가능한 독립형 컨테이너 구조.
 
-**2. 개인정보 보호 (Privacy)**
-- **YOLO (객체 탐지)**: 업로드된 사진에서 **사람 얼굴, 자동차 번호판**을 AI가 0.1초 만에 감지하여 **자동 블러(Blur)** 처리.
+### Slide 7: AI Engine 1 - STT & Preprocessing
+- **Title**: "시끄러운 거리에서도 내 목소리만 정확하게"
+- **Process Flow**:
+    1.  **Noise Reduction**: FFmpeg(`afftdn`)로 배경 소음(차 소리, 바람 소리) 제거.
+    2.  **Sound Normalization**: 제각각인 목소리 크기를 일정하게 평탄화.
+    3.  **STT (Whisper)**: 정제된 음성을 텍스트로 변환.
+    4.  **Anti-Hallucination**: "음...", "저기..." 같은 무의미한 추임새 및 AI 환각 제거 필터링.
 
-**3. 잡음 없는 음성 인식 (Clean Speech)**
-- **Noise Reduction**: 시끄러운 야외에서도 선명하게 인식하도록 잡음 제거 기술 적용.
+### Slide 8: AI Engine 2 - YOLO Object Detection
+- **Title**: "사진 한 장으로 개인정보 보호까지"
+- **Process Flow**:
+    - [원본 이미지] → **[YOLOv8 Analysis]** → [객체 탐지: 얼굴/번호판] → **[Auto Blurring]** → [격리 저장]
+- **Key Metric**: 탐지 임계값(Threshold) **0.1** (보안 사고 예방을 위해 아주 희미해도 가리도록 설정).
+
+### Slide 9: AI Engine 3 - Hybrid RAG (The Brain)
+- **Title**: "단순 검색을 넘어선 지능형 분류"
+- **User Story**: "돈을 못 받았어요" (어디에도 '노동부'란 단어는 없다.)
+- **Logic**:
+    1.  **Vector Search**: '돈', '못 받음' ↔ '임금 체불', '고용노동부' (의미적 연결).
+    2.  **BM25 Search**: 법령 내 정확한 키워드 매칭.
+    3.  **Decision Layer**: 행정안전부 쏠림 방지(MOIS Guard), 범용 법령 패널티 적용.
+- **Result**: 정확한 소관 부서(**고용노동부**) 및 근거 법령 자동 도출.
 
 ---
 
-## 6. 기대 효과 (Expected Impact)
-### "시민은 편하게, 행정은 빠르게"
+## [Section 4] Demo & UX: 서비스 흐름
 
-- **For 시민 (Citizens)**: 
-  - "어디에 신청하지?" 고민 해결 (접수 시간 10분 → 1분).
-  - 어르신도 쉽게 사용하는 '장벽 없는' 행정 서비스.
-  
-- **For 공무원 (Officers)**:
-  - 잘못 접수된 민원 재분류 업무 **Zero화**.
-  - RAG가 추천해주는 법령 근거로 신속한 답변 작성 가능.
+### Slide 10: 어르신의 민원 접수 (Scenario A)
+- **Visual**: 화면 캡처 또는 영상.
+- **Step 1**: 메인 화면에서 커다란 '마이크' 버튼 터치.
+- **Step 2**: "여기 하수구 냄새가 너무 심해." (음성 발화)
+- **Step 3**: 화면에 텍스트 자동 변환 확인 -> '접수' 터치.
+- **Step 4**: **[AI 분석 중...]** -> **[접수 완료: 기후환경과]** (자동 배정 결과 노출).
+
+### Slide 11: 일반인의 민원 접수 (Scenario B)
+- **Visual**: 화면 캡처.
+- **Step 1**: 텍스트 창에 "불법 주차 차량 신고합니다." 입력 및 사진 첨부.
+- **Step 2**: 사진 속 차 번호판이 자동으로 뿌옇게 가려지는(Blur) 모습 강조.
+- **Step 3**: 접수 즉시 관할 **[경찰청/교통과]** 로 분류됨.
+
+### Slide 12: 관리자(공무원) 대시보드
+- **Visul**: ApexCharts 기반의 화려한 대시보드.
+- **Content**:
+    - **실시간 현황**: 오늘 접수된 민원 수 카드.
+    - **병목 구간**: 처리가 늦어지는 부서(District Unprocessed) TOP 5 랭킹.
+    - **통계**: 소분류별 민원 증감 추이.
 
 ---
 
-## 7. 마무리 (Ending)
-- **비전**: "기술로 잇는 시민과 행정의 가장 쉬운 소통 창구, SafeGuard"
-- **Q&A**
+## [Section 5] Effect & Vision: 기대 효과
+
+### Slide 13: 정량적/정성적 효과
+- **Quantitative (숫자)**:
+    - 민원 접수 소요 시간: 10분 → **1분** (90% 단축).
+    - 오분류에 의한 이관(핑퐁): **0건** 목표.
+- **Qualitative (가치)**:
+    - **Inclusivity**: 디지털 취약 계층 포용.
+    - **Efficiency**: 법령 검색 시간 단축으로 공무원 업무 집중도 향상.
+
+### Slide 14: Future Roadmap
+- **Phase 1 (Now)**: 핵심 AI 엔진 구축 및 검증.
+- **Phase 2 (Next)**: 민원 답변 자동 생성(Drafting) 및 챗봇 연동.
+- **Phase 3 (Final)**: 전국 지자체 SaaS 확산 및 Digital Twin 연동.
+
+### Slide 15: Q&A 및 마무리
+- **Text**: "기술로 잇는 시민과 행정의 가장 편안한 연결, SafeGuard"
+- **Contact**: Team SafeGuard
